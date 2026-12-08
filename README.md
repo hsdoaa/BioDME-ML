@@ -9,3 +9,24 @@ BioDME-ML run in two phases:
 5-fold cross validation testing of ML models on GSE160306 dataset
 
 5-fold cross validation testing on a combination of GSE160306 and GSE160308 datasets (Integrated 5-fold cross validation testing).
+
+# Running  BioDME-ML:
+
+In order to run  BioDME-ML, the user has to choose one of the two BioDME-ML running phases mentioned above and run one of following python commands corresponding to the chosen running phase:
+
+1-python gse1_cv.py               
+To run 5-fold cross validation testing of SVM (best performing ML model) on GSE160306 dataset
+
+Or 
+
+2-python merge2gse_cv.py          
+To run 5-fold cross validation testing of NN (best performing ML model) on a combination of GSE160306 and  GSE160308 datasets  
+
+
+# Note:
+- The user should include the count matrix and metadata files of GSE160306 dataset in the same path of gse1_cv.py
+- The user should include the count matrix and metadata files of GSE160306 and GSE160308 dataset in the same path of merge2gse_cv.py 
+
+We applied BioDME-ML pipeline to GSE160306 and GSE160308 datasets for identifying the DME biomarkers and using them with ML for DME detection. However, the user is free to apply  BioDME-ML pipeline to other GSE datasets related to other diseases following the instructions mentioned above for identifying the biomarkers of those diseases and detecting them using ML models integrated in BioDME-ML pipeline.
+
+
