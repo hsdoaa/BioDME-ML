@@ -24,8 +24,8 @@ To run 5-fold cross validation testing of NN (best performing ML model) on a com
 
 
 # Note:
-- The user should include the count matrix and metadata files of GSE160306 dataset in the same path of gse1_cv.py
-- The user should include the count matrix and metadata files of GSE160306 and GSE160308 dataset in the same path of merge2gse_cv.py 
+- The user should include the count matrix (GSE160306_count_matrix.csv) and metadata (GSE160306_metadata.csv) files of GSE160306 dataset in the same path of gse1_cv.py
+- The user should include the count matrix and metadata files of GSE160306 (GSE160306_count_matrix.csv and GSE160306_metadata.csv) and GSE160308 dataset (GSE160308_count_matrix.csv and GSE160308_metadata.csv) in the same path of merge2gse_cv.py 
 
 We applied BioDME-ML pipeline to GSE160306 and GSE160308 datasets for identifying the DME biomarkers and using them with ML for DME detection. However, the user is free to apply  BioDME-ML pipeline to other GSE datasets related to other diseases following the instructions mentioned above for identifying the biomarkers of those diseases and detecting them using ML models integrated in BioDME-ML pipeline.
 
